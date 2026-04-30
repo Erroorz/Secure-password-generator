@@ -26,7 +26,7 @@ print(f"Your new password for {Service} is:",result)
 choice = input(f"Would you like to save the password for {Service}: (y/n)").lower()
 
 if choice == "y":
-    with open("password.txt", "a") as f:
+    with open(".password.txt", "a") as f:
         f.write(f"{Service}:{result}\n")
 else:
     exit()
